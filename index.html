@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Brain Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body,html{
+            height:100%;
+            font-family:Arial, sans-serif;
+        }
+
+        video{
+            position:fixed;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            z-index:-1;
+        }
+
+        .content{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            flex-direction:column;
+            color:white;
+            text-align:center;
+            background:rgba(0,0,0,0.5);
+        }
+
+        h1{
+            font-size:60px;
+        }
+
+        p{
+            font-size:20px;
+            margin-top:20px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <video autoplay muted loop playsinline>
+        <source src="brain.mp4" type="video/mp4">
+    </video>
+
+    <div class="content">
+        <h1>Brain Innovation</h1>
+        <p>Neural Engineering & Biomedical Technology</p>
+    </div>
+
+</body>
+</html>
